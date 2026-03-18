@@ -20,6 +20,7 @@ class DePay_WC_Payments {
 		include_once DEPAY_WC_ABSPATH . 'includes/class-depay-wc-payments-gateway-avalanche.php';
 		include_once DEPAY_WC_ABSPATH . 'includes/class-depay-wc-payments-gateway-base.php';
 		include_once DEPAY_WC_ABSPATH . 'includes/class-depay-wc-payments-gateway-bsc.php';
+		include_once DEPAY_WC_ABSPATH . 'includes/class-depay-wc-payments-gateway-celo.php';
 		include_once DEPAY_WC_ABSPATH . 'includes/class-depay-wc-payments-gateway-ethereum.php';
 		include_once DEPAY_WC_ABSPATH . 'includes/class-depay-wc-payments-gateway-fantom.php';
 		include_once DEPAY_WC_ABSPATH . 'includes/class-depay-wc-payments-gateway-gnosis.php';
